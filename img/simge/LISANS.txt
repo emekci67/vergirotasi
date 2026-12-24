@@ -1,0 +1,2 @@
+Bu klasördeki 3B simgeler Microsoft Fluent Emoji (https://github.com/microsoft/fluentui-emoji) setindendir.
+MIT Lisansı – Copyright (c) Microsoft Corporation.
